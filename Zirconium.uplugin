@@ -18,6 +18,11 @@
 	"BuiltInInitialFeatureState": "Active",
 	"Plugins": [
 		{
+			"Name": "ExtendedMachines",
+			"Enabled": true,
+			"SemVersion": "^1.0.1"
+		},
+		{
 			"Name": "KBFL",
 			"Enabled": true,
 			"SemVersion": "^2026.3.471"
@@ -30,7 +35,7 @@
 		{
 			"Name": "KhaosLib",
 			"Enabled": true,
-			"SemVersion": "^1.2.0"
+			"SemVersion": "^1.2.1"
 		},
 		{
 			"Name": "SML",

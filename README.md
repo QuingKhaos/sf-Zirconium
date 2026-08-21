@@ -4,9 +4,29 @@
 
 Adds mineable Zircon, Zirconia, Zirconium Plates, and more to the game. Modifies several recipes to use new resources and intermediates. If [Tin](https://ficsit.app/mod/Tin) is enabled, Zircaloy is also available.
 
-Zircon is available early game and mineable by hand but very little is needed early on. Refined products become available later. If [Titanium](https://ficsit.app/mod/KhaosTitanium) is enabled, making Zirconia from Zircon will also yield Titanium Ore as a byproduct.
+Zircon is available early game and mineable by hand but very little is needed early on. Refined products become available later.
 
 If you need to plan things out, you can use my [custom database](https://github.com/QuingKhaos/KhaosSatisfactoryModelerData) for Satisfactory Modeler.
+
+## What's in this mod?
+
+### Zircon
+
+Zircon node placement is preliminary and subject to change based on playtesting and feedback.
+
+<details>
+<summary>Map (spoiler!)</summary>
+<img src="https://github.com/QuingKhaos/sf-Zirconium/blob/0.x/.github/images/Map.png?raw=true" alt="Map" width="100%" /> <!-- markdownlint-disable MD044 --> <br />
+Legend: Green = Pure, Orange = Normal, Red = Impure
+</details>
+
+### Zirconia
+
+![Zirconia recipe](https://github.com/QuingKhaos/sf-Zirconium/blob/0.x/.github/images/Recipe_Zirconia.png?raw=true)
+
+If [Titanium](https://ficsit.app/mod/KhaosTitanium) is enabled, Zirconia smelting outputs Titanium Ore as a byproduct.
+
+![Zirconia with Titanium recipe](https://github.com/QuingKhaos/sf-Zirconium/blob/0.x/.github/images/Recipe_Zirconia_Titanium.png?raw=true)
 
 ## License
 
