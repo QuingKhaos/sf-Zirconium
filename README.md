@@ -28,6 +28,10 @@ If [Titanium](https://ficsit.app/mod/KhaosTitanium) is enabled, Zirconia smeltin
 
 ![Zirconia with Titanium recipe](https://github.com/QuingKhaos/sf-Zirconium/blob/0.x/.github/images/Recipe_Zirconia_Titanium.png?raw=true)
 
+### Zirconium Sponge
+
+![Zirconium Sponge recipe](https://github.com/QuingKhaos/sf-Zirconium/blob/0.x/.github/images/Recipe_ZirconiumSponge.png?raw=true)
+
 ## License
 
 This mod is licensed under the [GNU GPLv3](https://www.gnu.org/licenses/gpl-3.0.en.html). You are free to use, modify, and distribute this mod under the same terms of the license.
