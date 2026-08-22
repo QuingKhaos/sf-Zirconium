@@ -44,11 +44,21 @@ If [Titanium](https://ficsit.app/mod/KhaosTitanium) is enabled, Zirconia smeltin
 
 ![Heat-Fused Frame alternate recipe](https://github.com/QuingKhaos/sf-Zirconium/blob/0.x/.github/images/Recipe_Alternate_HeatFusedFrame.png?raw=true)
 
-Zirconium plate has higher priority compared to [Lead](https://ficsit.app/mod/Lead) for the following recipe changes:
+Zirconium Plate has higher priority compared to [Lead](https://ficsit.app/mod/Lead) for the following recipe changes:
 
 ![Encased Uranium Cell recipe](https://github.com/QuingKhaos/sf-Zirconium/blob/0.x/.github/images/Recipe_EncasedUraniumCell.png?raw=true)
 
 ![Encased Plutonium Cell recipe](https://github.com/QuingKhaos/sf-Zirconium/blob/0.x/.github/images/Recipe_EncasedPlutoniumCell.png?raw=true)
+
+### Zircaloy 4
+
+![Zircaloy 4 recipe](https://github.com/QuingKhaos/sf-Zirconium/blob/0.x/.github/images/Recipe_Zircaloy4.png?raw=true)
+
+Zircaloy 4 has an even higher priority compared to Zirconium Plate for the following recipe changes:
+
+![Encased Uranium Cell with Zircaloy 4 recipe](https://github.com/QuingKhaos/sf-Zirconium/blob/0.x/.github/images/Recipe_EncasedUraniumCell_Zircaloy4.png?raw=true)
+
+![Encased Plutonium Cell with Zircaloy 4 recipe](https://github.com/QuingKhaos/sf-Zirconium/blob/0.x/.github/images/Recipe_EncasedPlutoniumCell_Zircaloy4.png?raw=true)
 
 ## License
 
