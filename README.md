@@ -16,7 +16,7 @@ If you need to plan things out, you can use my [custom database](https://github.
 
 #### Zircon
 
-Zircon node placement is preliminary and subject to change based on playtesting and feedback.
+Zircon has a mining cycle time of 150%. Node placement is preliminary and subject to change based on playtesting and feedback.
 
 <details>
 <summary>Map (spoiler!)</summary>
