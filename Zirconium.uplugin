@@ -16,6 +16,13 @@
 	"IsExperimentalVersion": false,
 	"Installed": false,
 	"BuiltInInitialFeatureState": "Active",
+	"LocalizationTargets": [
+		{
+			"Name": "Zirconium",
+			"LoadingPolicy": "Always",
+			"ConfigGenerationPolicy": "Never"
+		}
+	],
 	"Plugins": [
 		{
 			"Name": "ExtendedMachines",
@@ -41,6 +48,12 @@
 			"Name": "SML",
 			"Enabled": true,
 			"SemVersion": "^3.12.0"
+		},
+		{
+			"Name": "KhaosTitanium",
+			"Enabled": true,
+			"Optional": true,
+			"SemVersion": ">=0.1.0"
 		}
 	],
 	"GameVersion": ">=502094"
