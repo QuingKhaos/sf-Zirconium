@@ -1,0 +1,14 @@
+type: cdo
+patches:
+  - target: /Game/FactoryGame/Schematics/Alternate/New_Update4/Schematic_Alternate_HeatFusedFrame.Schematic_Alternate_HeatFusedFrame_C
+    properties:
+      - path: mSchematicDependencies
+        value:
+          - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+            properties:
+              - path: mSchematics
+                value:
+                  - /Game/FactoryGame/Schematics/Progression/Schematic_8-5.Schematic_8-5_C
+                  - /Zirconium/Schematics/Schematic_ZirconiumProcessing.Schematic_ZirconiumProcessing_C
+              - path: mRequireAllSchematicsToBePurchased
+                value: true

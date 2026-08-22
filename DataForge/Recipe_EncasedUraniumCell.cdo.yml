@@ -1,0 +1,29 @@
+---
+type: cdo
+conditions:
+  hasMod:
+    - Tin@>=0.1.0
+  ifNotMatch: true
+patches:
+  - target: /Game/FactoryGame/Recipes/Assembler/Recipe_UraniumCell.Recipe_UraniumCell_C
+    properties:
+      - path: mIngredients
+        op: replace
+        index: 1
+        value:
+          ItemClass: /Zirconium/Resources/ZirconiumPlate/Desc_ZirconiumPlate.Desc_ZirconiumPlate_C
+          Amount: 3
+---
+type: cdo
+conditions:
+  hasMod:
+    - Tin@>=0.1.0
+patches:
+  - target: /Game/FactoryGame/Recipes/Assembler/Recipe_UraniumCell.Recipe_UraniumCell_C
+    properties:
+      - path: mIngredients
+        op: replace
+        index: 1
+        value:
+          ItemClass: /Zirconium/Resources/Zircaloy4/Desc_Zircaloy4.Desc_Zircaloy4_C
+          Amount: 3

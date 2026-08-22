@@ -1,0 +1,155 @@
+{
+	"FormatVersion": 1,
+	"Namespace": "",
+	"Subnamespaces": [
+		{
+			"Namespace": "Zirconium",
+			"Children": [
+				{
+					"Source":
+					{
+						"Text": "A great ceramic."
+					},
+					"Keys": [
+						{
+							"Key": "Zirconia/Desc",
+							"Path": "/Zirconium/ST_Zirconium.ST_Zirconium"
+						}
+					]
+				},
+				{
+					"Source":
+					{
+						"Text": "Advanced ceramic/metal composites."
+					},
+					"Keys": [
+						{
+							"Key": "Cermet/Desc",
+							"Path": "/Zirconium/ST_Zirconium.ST_Zirconium"
+						}
+					]
+				},
+				{
+					"Source":
+					{
+						"Text": "Alternate: Zirconium Powder"
+					},
+					"Keys": [
+						{
+							"Key": "ZirconiumPowder/Recipe",
+							"Path": "/Zirconium/ST_Zirconium.ST_Zirconium"
+						}
+					]
+				},
+				{
+					"Source":
+					{
+						"Text": "Cermet"
+					},
+					"Keys": [
+						{
+							"Key": "Cermet/Name",
+							"Path": "/Zirconium/ST_Zirconium.ST_Zirconium"
+						}
+					]
+				},
+				{
+					"Source":
+					{
+						"Text": "Produce advanced ceramic/metal composites."
+					},
+					"Keys": [
+						{
+							"Key": "Cermet/Schematic/Desc",
+							"Path": "/Zirconium/ST_Zirconium.ST_Zirconium"
+						}
+					]
+				},
+				{
+					"Source":
+					{
+						"Text": "Zircaloy 4"
+					},
+					"Keys": [
+						{
+							"Key": "Zircaloy4/Name",
+							"Path": "/Zirconium/ST_Zirconium.ST_Zirconium"
+						}
+					]
+				},
+				{
+					"Source":
+					{
+						"Text": "Zircon"
+					},
+					"Keys": [
+						{
+							"Key": "Zircon/Name",
+							"Path": "/Zirconium/ST_Zirconium.ST_Zirconium"
+						}
+					]
+				},
+				{
+					"Source":
+					{
+						"Text": "Zirconia"
+					},
+					"Keys": [
+						{
+							"Key": "Zirconia/Name",
+							"Path": "/Zirconium/ST_Zirconium.ST_Zirconium"
+						}
+					]
+				},
+				{
+					"Source":
+					{
+						"Text": "Zirconia Processing"
+					},
+					"Keys": [
+						{
+							"Key": "ZirconiaProcessing/Name",
+							"Path": "/Zirconium/ST_Zirconium.ST_Zirconium"
+						}
+					]
+				},
+				{
+					"Source":
+					{
+						"Text": "Zirconium Plate"
+					},
+					"Keys": [
+						{
+							"Key": "ZirconiumPlate/Name",
+							"Path": "/Zirconium/ST_Zirconium.ST_Zirconium"
+						}
+					]
+				},
+				{
+					"Source":
+					{
+						"Text": "Zirconium Processing"
+					},
+					"Keys": [
+						{
+							"Key": "ZirconiumProcessing/Name",
+							"Path": "/Zirconium/ST_Zirconium.ST_Zirconium"
+						}
+					]
+				},
+				{
+					"Source":
+					{
+						"Text": "Zirconium Sponge"
+					},
+					"Keys": [
+						{
+							"Key": "ZirconiumSponge/Name",
+							"Path": "/Zirconium/ST_Zirconium.ST_Zirconium"
+						}
+					]
+				}
+			]
+		}
+	]
+}

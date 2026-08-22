@@ -32,6 +32,8 @@
     "shortcut": false,
     "url_inline": false
   },
+  "no-duplicate-heading": false,
+  "no-inline-html": false,
   "ol-prefix": {
     "style": "ordered"
   },

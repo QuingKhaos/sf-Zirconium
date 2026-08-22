@@ -1,0 +1,143 @@
+{
+	"FormatVersion": 2,
+	"Namespace": "",
+	"Subnamespaces": [
+		{
+			"Namespace": "Zirconium",
+			"Children": [
+				{
+					"Source":
+					{
+						"Text": "A great ceramic."
+					},
+					"Translation":
+					{
+						"Text": "優秀な焼結体。"
+					},
+					"Key": "Zirconia/Desc"
+				},
+				{
+					"Source":
+					{
+						"Text": "Advanced ceramic/metal composites."
+					},
+					"Translation":
+					{
+						"Text": "高度なセラミック・金属複合材"
+					},
+					"Key": "Cermet/Desc"
+				},
+				{
+					"Source":
+					{
+						"Text": "Alternate: Zirconium Powder"
+					},
+					"Translation":
+					{
+						"Text": ""
+					},
+					"Key": "ZirconiumPowder/Recipe"
+				},
+				{
+					"Source":
+					{
+						"Text": "Cermet"
+					},
+					"Translation":
+					{
+						"Text": "サーメット"
+					},
+					"Key": "Cermet/Name"
+				},
+				{
+					"Source":
+					{
+						"Text": "Produce advanced ceramic/metal composites."
+					},
+					"Translation":
+					{
+						"Text": "高度なセラミック金属複合材を生産します。"
+					},
+					"Key": "Cermet/Schematic/Desc"
+				},
+				{
+					"Source":
+					{
+						"Text": "Zircaloy 4"
+					},
+					"Translation":
+					{
+						"Text": "ジルカロイ-4"
+					},
+					"Key": "Zircaloy4/Name"
+				},
+				{
+					"Source":
+					{
+						"Text": "Zircon"
+					},
+					"Translation":
+					{
+						"Text": "ジルコン"
+					},
+					"Key": "Zircon/Name"
+				},
+				{
+					"Source":
+					{
+						"Text": "Zirconia"
+					},
+					"Translation":
+					{
+						"Text": "ジルコニア"
+					},
+					"Key": "Zirconia/Name"
+				},
+				{
+					"Source":
+					{
+						"Text": "Zirconia Processing"
+					},
+					"Translation":
+					{
+						"Text": "ジルコニア処理"
+					},
+					"Key": "ZirconiaProcessing/Name"
+				},
+				{
+					"Source":
+					{
+						"Text": "Zirconium Plate"
+					},
+					"Translation":
+					{
+						"Text": "ジルコニウム板"
+					},
+					"Key": "ZirconiumPlate/Name"
+				},
+				{
+					"Source":
+					{
+						"Text": "Zirconium Processing"
+					},
+					"Translation":
+					{
+						"Text": ""
+					},
+					"Key": "ZirconiumProcessing/Name"
+				},
+				{
+					"Source":
+					{
+						"Text": "Zirconium Sponge"
+					},
+					"Translation":
+					{
+						"Text": ""
+					},
+					"Key": "ZirconiumSponge/Name"
+				}
+			]
+		}
+	]
+}

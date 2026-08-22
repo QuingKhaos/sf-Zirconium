@@ -1,0 +1,9 @@
+type: cdo
+patches:
+  - target: /Game/FactoryGame/Recipes/Buildings/Recipe_SmelterMk1.Recipe_SmelterMk1_C
+    properties:
+      - path: mIngredients
+        op: append
+        value:
+          ItemClass: /Zirconium/Resources/Zirconia/Desc_Zirconia.Desc_Zirconia_C
+          Amount: 10
