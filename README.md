@@ -28,13 +28,27 @@ If [Titanium](https://ficsit.app/mod/KhaosTitanium) is enabled, Zirconia smeltin
 
 ![Zirconia with Titanium recipe](https://github.com/QuingKhaos/sf-Zirconium/blob/0.x/.github/images/Recipe_Zirconia_Titanium.png?raw=true)
 
+![Cooling System recipe](https://github.com/QuingKhaos/sf-Zirconium/blob/0.x/.github/images/Recipe_CoolingSystem.png?raw=true)
+
 ### Zirconium Sponge
 
 ![Zirconium Sponge recipe](https://github.com/QuingKhaos/sf-Zirconium/blob/0.x/.github/images/Recipe_ZirconiumSponge.png?raw=true)
 
+![Zirconium Powder alternate recipe](https://github.com/QuingKhaos/sf-Zirconium/blob/0.x/.github/images/Recipe_Alternate_ZirconiumPowder.png?raw=true)
+
 ### Zirconium Plate
 
 ![Zirconium Plate recipe](https://github.com/QuingKhaos/sf-Zirconium/blob/0.x/.github/images/Recipe_ZirconiumPlate.png?raw=true)
+
+![Explosive Rebar recipe](https://github.com/QuingKhaos/sf-Zirconium/blob/0.x/.github/images/Recipe_ExplosiveRebar.png?raw=true)
+
+![Heat-Fused Frame alternate recipe](https://github.com/QuingKhaos/sf-Zirconium/blob/0.x/.github/images/Recipe_Alternate_HeatFusedFrame.png?raw=true)
+
+Zirconium plate has higher priority compared to [Lead](https://ficsit.app/mod/Lead) for the following recipe changes:
+
+![Encased Uranium Cell recipe](https://github.com/QuingKhaos/sf-Zirconium/blob/0.x/.github/images/Recipe_EncasedUraniumCell.png?raw=true)
+
+![Encased Plutonium Cell recipe](https://github.com/QuingKhaos/sf-Zirconium/blob/0.x/.github/images/Recipe_EncasedPlutoniumCell.png?raw=true)
 
 ## License
 

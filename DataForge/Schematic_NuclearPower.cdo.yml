@@ -1,0 +1,14 @@
+---
+type: cdo
+conditions:
+  hasMod:
+    - Tin@>=0.1.0
+  ifNotMatch: true
+patches:
+  - target: /Game/FactoryGame/Schematics/Progression/Schematic_8-1.Schematic_8-1_C
+    properties:
+      - path: mCost
+        op: append
+        value:
+          ItemClass: /Zirconium/Resources/ZirconiumPlate/Desc_ZirconiumPlate.Desc_ZirconiumPlate_C
+          Amount: 500

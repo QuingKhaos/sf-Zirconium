@@ -1,0 +1,12 @@
+type: cdo
+conditions:
+  hasMod:
+    - Tin@>=0.1.0
+patches:
+  - target: /Tin/Schematics/Schematic_TinAlloysProduction.Schematic_TinAlloysProduction_C
+    properties:
+      - path: mCost
+        op: append
+        value:
+          ItemClass: /Zirconium/Resources/Zirconia/Desc_Zirconia.Desc_Zirconia_C
+          Amount: 300

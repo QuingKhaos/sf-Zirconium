@@ -1,0 +1,10 @@
+type: cdo
+patches:
+  - target: /Game/FactoryGame/Recipes/Buildings/Recipe_GeneratorNuclear.Recipe_GeneratorNuclear_C
+    properties:
+      - path: mIngredients
+        op: replace
+        index: 2
+        value:
+          ItemClass: /Zirconium/Resources/ZirconiumPlate/Desc_ZirconiumPlate.Desc_ZirconiumPlate_C
+          Amount: 100
