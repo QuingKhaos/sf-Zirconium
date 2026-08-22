@@ -1,3 +1,18 @@
 ---------------------------------------------------------------------------------------------------
 Version: 0.1.0
 Date: ????
+  Features:
+    - Implement Zirconium.
+  Locale:
+    - Add partial Chinese (Simplified) translation.
+    - Add partial Chinese (Traditional) translation.
+    - Add partial French translation.
+    - Add partial German translation.
+    - Add partial Japanese translation.
+    - Add partial Korean translation.
+    - Add partial Polish translation.
+    - Add partial Portuguese (Brazil) translation.
+    - Add partial Russian translation.
+    - Add partial Spanish (Spain) translation.
+    - Add partial Turkish translation.
+    - Add partial Ukrainian translation.
