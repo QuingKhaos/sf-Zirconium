@@ -1,0 +1,19 @@
+---
+type: cdo
+conditions:
+  hasMod:
+    - KhaosTitanium@>=0.1.0
+patches:
+  - target: /Zirconium/Resources/Cermet/Recipe_Cermet.Recipe_Cermet_C
+    properties:
+      - path: mIngredients
+        op: append
+        value:
+          ItemClass: /KhaosTitanium/Resources/TitaniumPlate/Desc_TitaniumPlate.Desc_TitaniumPlate_C
+          Amount: 1
+      - path: mProduct[0].Amount
+        op: add
+        value: 1
+      - path: mManufactoringDuration
+        op: add
+        value: 1

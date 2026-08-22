@@ -1,0 +1,9 @@
+type: cdo
+patches:
+  - target: /Game/FactoryGame/Recipes/SpaceElevatorParts/Recipe_SpaceElevatorPart_4.Recipe_SpaceElevatorPart_4_C
+    properties:
+      - path: mIngredients
+        op: append
+        value:
+          ItemClass: /Zirconium/Resources/Cermet/Desc_Cermet.Desc_Cermet_C
+          Amount: 5

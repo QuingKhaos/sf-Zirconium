@@ -1,0 +1,9 @@
+type: cdo
+patches:
+  - target: /Game/FactoryGame/Schematics/Progression/Schematic_5-2.Schematic_5-2_C
+    properties:
+      - path: mCost
+        op: append
+        value:
+          ItemClass: /Zirconium/Resources/Cermet/Desc_Cermet.Desc_Cermet_C
+          Amount: 50

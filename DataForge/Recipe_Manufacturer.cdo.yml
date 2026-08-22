@@ -1,0 +1,9 @@
+type: cdo
+patches:
+  - target: /Game/FactoryGame/Recipes/Buildings/Recipe_ManufacturerMk1.Recipe_ManufacturerMk1_C
+    properties:
+      - path: mIngredients
+        op: append
+        value:
+          ItemClass: /Zirconium/Resources/Cermet/Desc_Cermet.Desc_Cermet_C
+          Amount: 20
