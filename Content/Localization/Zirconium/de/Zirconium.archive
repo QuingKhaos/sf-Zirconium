@@ -34,7 +34,7 @@
 					},
 					"Translation":
 					{
-						"Text": ""
+						"Text": "Alternative: Zirkoniumpulver"
 					},
 					"Key": "ZirconiumPowder/Recipe"
 				},
@@ -45,7 +45,7 @@
 					},
 					"Translation":
 					{
-						"Text": ""
+						"Text": "Cermet"
 					},
 					"Key": "Cermet/Name"
 				},
@@ -56,7 +56,7 @@
 					},
 					"Translation":
 					{
-						"Text": ""
+						"Text": "Stellt fortschrittliche Keramik-Metall-Verbundwerkstoffe her."
 					},
 					"Key": "Cermet/Schematic/Desc"
 				},
@@ -67,7 +67,7 @@
 					},
 					"Translation":
 					{
-						"Text": ""
+						"Text": "Zircaloy 4"
 					},
 					"Key": "Zircaloy4/Name"
 				},
@@ -89,7 +89,7 @@
 					},
 					"Translation":
 					{
-						"Text": "Zirkonia"
+						"Text": "Zirkoniumoxid"
 					},
 					"Key": "Zirconia/Name"
 				},
@@ -100,7 +100,7 @@
 					},
 					"Translation":
 					{
-						"Text": "Zirkonverarbeitung"
+						"Text": "Zirkonoxidverarbeitung"
 					},
 					"Key": "ZirconiaProcessing/Name"
 				},
